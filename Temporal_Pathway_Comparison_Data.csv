@@ -1,0 +1,25 @@
+Pathway,Database,Year2022,Year2026,Change
+mTOR,ConsensusPathDB,46,192,146
+mTOR,KEGG,156,158,2
+mTOR,Pathway Commons,41,77,36
+mTOR,PathDIP,418,419,1
+mTOR,Reactome,41,52,11
+mTOR,PANTHER,0,0,0
+MAPK,ConsensusPathDB,65,76,11
+MAPK,KEGG,294,301,7
+MAPK,Pathway Commons,252,254,2
+MAPK,PathDIP,590,619,29
+MAPK,Reactome,657,841,184
+MAPK,PANTHER,30,30,0
+DNA double-strand break response,ConsensusPathDB,150,0,-150
+DNA double-strand break response,KEGG,51,139,88
+DNA double-strand break response,Pathway Commons,153,0,-153
+DNA double-strand break response,PathDIP,166,61,-105
+DNA double-strand break response,Reactome,150,100,-50
+DNA double-strand break response,PANTHER,0,0,0
+Toll-like receptor,ConsensusPathDB,170,0,-170
+Toll-like receptor,KEGG,104,109,5
+Toll-like receptor,Pathway Commons,11,0,-11
+Toll-like receptor,PathDIP,709,0,-709
+Toll-like receptor,Reactome,170,115,-55
+Toll-like receptor,PANTHER,21,46,25
