@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the associated publication if available."
+title: "Pathway Database Comparison and Analysis"
+type: software
+version: 1.0.0
+date-released: 2026-12-14
